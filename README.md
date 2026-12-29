@@ -4,6 +4,7 @@
 
 ## 工具说明 tools/
 
+- tools/rukia_cut.py — 我们自己的小剪辑工具：取材抽帧拼图 / 横屏完整放进竖屏留白导出 / 发布前 QC（用法见 tools/rukia-cut.md）
 - tools/ffmpeg-recipes.md — 变速、辉光、白闪、RGB 故障、竖屏导出
 - tools/heier-style.md — 黑二式单人封神剪法 + 白霞罚应用
 - tools/qc-loudness.md — 响度标准化与发布前 QC 清单
